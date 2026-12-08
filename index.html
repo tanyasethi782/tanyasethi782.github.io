@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tanya Sethi</title>
+<meta name="claude:search" content="Personal academic homepage of Tanya Sethi, an economics PhD candidate at the University of Virginia. A minimal single-column site with two tabs: About, with a photo, short bio, CV link and email address, and Research, listing work in progress with abstracts, working papers and publications. Researcher website, academic profile page.">
+<meta name="description" content="Tanya Sethi is a PhD candidate in Economics at the University of Virginia working on macroeconomics and international finance.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+/* Layout: one left-aligned reading column, 40rem wide; sans labels over serif text; two views switched by #about / #research. */
+:root{--bg:#fbfcfd;--ink:#16202b;--muted:#5b6876;--rule:#dde3ea;--accent:#1d4e7a;
+--serif:"Source Serif 4",Georgia,"Times New Roman",serif;--sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10161d;--ink:#e6ebf0;--muted:#97a4b2;--rule:#27313c;--accent:#8fbfe8;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#10161d;--ink:#e6ebf0;--muted:#97a4b2;--rule:#27313c;--accent:#8fbfe8;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:1.125rem;line-height:1.6;-webkit-font-smoothing:antialiased}
+.page{max-width:40rem;margin:0 auto;padding:2rem 1.25rem 4rem;display:flex;flex-direction:column;gap:3rem}
+a{color:var(--accent);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{margin:0}
+@media (max-width:480px){body{font-size:1.0625rem}.page{gap:2.25rem}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="page">
+
+<style>
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.5rem 1.5rem;font-family:var(--sans);font-size:.95rem;padding-bottom:.9rem;border-bottom:1px solid var(--rule)}
+.top .site{font-weight:500;color:var(--ink);text-decoration:none}
+.top ul{display:flex;gap:1.5rem;list-style:none;margin:0;padding:0}
+.top ul a{color:var(--muted);text-decoration:none;padding-bottom:.9rem}
+.top ul a:hover{color:var(--ink)}
+.top ul a[aria-current="page"]{color:var(--ink);font-weight:500;border-bottom:2px solid var(--accent)}
+main{display:flex;flex-direction:column;gap:3rem}
+.view{display:flex;flex-direction:column;gap:3rem}
+.js .view[hidden]{display:none}
+</style>
+<nav class="top" aria-label="Site">
+  <a class="site" href="#about">Tanya Sethi</a>
+  <ul>
+    <li><a href="#about" data-view="about">About</a></li>
+    <li><a href="#research" data-view="research">Research</a></li>
+  </ul>
+</nav>
+
+<main>
+
+<style>
+.intro{display:flex;flex-direction:column;gap:1.5rem}
+.id{display:flex;flex-wrap:wrap;align-items:flex-end;gap:1.25rem 1.75rem}
+.id img{width:9.5rem;height:auto;max-width:100%;border-radius:4px;display:block}
+h1{font-size:2.5rem;font-weight:600;line-height:1.1;letter-spacing:-.01em}
+.affil{font-family:var(--sans);font-size:.95rem;color:var(--muted);margin-top:.5rem}
+.bio{display:flex;flex-direction:column;gap:1rem}
+.links{font-family:var(--sans);font-size:.95rem;display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;list-style:none;margin:0;padding:0}
+.links a{font-weight:500}
+</style>
+<div class="view" id="about" data-name="about">
+  <div class="intro">
+    <div class="id">
+      <img src="tanya-sethi.jpg" alt="Portrait of Tanya Sethi" width="560" height="700">
+      <div>
+        <h1>Tanya Sethi</h1>
+        <p class="affil">PhD Candidate, Department of Economics, University of Virginia</p>
+      </div>
+    </div>
+    <div class="bio">
+      <p>I am a PhD candidate in Economics at the University of Virginia, working in macroeconomics and international finance. My research studies how governments manage risk on the public balance sheet, and how the structure of foreign exchange markets shapes currency risk.</p>
+      <p>Before the PhD, I was an economist at Guyana's Ministry of Finance as an ODI Fellow, where I worked on macroeconomic forecasting, debt sustainability analysis, and the national budget.</p>
+    </div>
+    <ul class="links">
+      <li><a href="Tanya_Sethi_CV.pdf">Curriculum Vitae (PDF)</a></li>
+      <li><a href="mailto:tanyasethi@virginia.edu">tanyasethi@virginia.edu</a></li>
+    </ul>
+  </div>
+</div>
+
+<style>
+section{display:flex;flex-direction:column;gap:1.75rem}
+h2{font-family:var(--sans);font-size:.8rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding-bottom:.6rem;border-bottom:1px solid var(--rule)}
+article{display:flex;flex-direction:column;gap:.45rem}
+h3{font-size:1.3rem;font-weight:600;line-height:1.3}
+.meta{font-family:var(--sans);font-size:.95rem;color:var(--muted)}
+.meta em{font-style:italic}
+.abstract{font-size:1.0625rem;margin-top:.15rem}
+</style>
+<div class="view" id="research" data-name="research">
+  <section aria-labelledby="wip">
+    <h2 id="wip">Research in Progress</h2>
+
+    <article>
+      <h3>Risk-Taking on the Public Balance Sheet</h3>
+      <p class="abstract">How much risk should a government take with the financial wealth it manages for its citizens? I study a model in which the government chooses transfers and its portfolio's equity share to maximise the welfare of hand-to-mouth households, and most national wealth cannot be traded. Calibrated to Norway, the model implies an all-equity portfolio unless risk aversion is implausibly high, against 71 percent in its sovereign fund. At moderate risk aversion, Norway's portfolio and spending are optimal if the government is insuring against a rare joint collapse in equity prices and domestic output.</p>
+    </article>
+
+    <article>
+      <h3>Market Segmentation, FX Routing, and Currency Exposure</h3>
+      <p class="meta">with Paula Beltran, Yao Chen, and Chang He</p>
+      <p class="abstract">Most currencies reach global FX markets through a hub currency: the dollar or the euro. We study how this routing architecture shapes each currency's exposure to shocks to dealer capacity. Using daily spot exchange rate data, we document triangular deviations and show they respond to market segmentation. We develop a model in which FX conversions can take alternative routes through either hub or a direct market. A squeeze at one hub hits all of its markets at once, but with currency-specific effects. Currencies with the same position against a hub can therefore have different exposures to it, with implications for de-dollarization and sanctions.</p>
+    </article>
+  </section>
+
+  <section aria-labelledby="wp">
+    <h2 id="wp">Working Papers</h2>
+    <article>
+      <h3>Term Length and Legislative Behaviour: Evidence from a Natural Experiment in India</h3>
+      <p class="meta">with Sarthak Agrawal, Saloni Bhogale, and Madhav Malhotra</p>
+      <p class="meta">Under review</p>
+    </article>
+  </section>
+
+  <section aria-labelledby="pubs">
+    <h2 id="pubs">Publications</h2>
+    <article>
+      <h3>Cohort Profile: Real-Time Insights of COVID-19 in India</h3>
+      <p class="meta">with A. Banerjee et al.</p>
+      <p class="meta"><em>BMC Public Health</em>, 23:292 (2023)</p>
+    </article>
+  </section>
+</div>
+
+</main>
+</div>
+
+<script>
+(function () {
+  document.documentElement.classList.add('js');
+  var views = document.querySelectorAll('.view');
+  var links = document.querySelectorAll('.top a[data-view]');
+  function show() {
+    var name = location.hash === '#research' ? 'research' : 'about';
+    views.forEach(function (v) { v.hidden = v.dataset.name !== name; });
+    links.forEach(function (a) {
+      if (a.dataset.view === name) a.setAttribute('aria-current', 'page');
+      else a.removeAttribute('aria-current');
+    });
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', show);
+  show();
+})();
+</script>
+</body>
+</html>
